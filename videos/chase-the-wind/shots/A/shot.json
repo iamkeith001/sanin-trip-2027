@@ -1,0 +1,32 @@
+{
+ "duration": 6,
+ "size": [
+  1344,
+  768
+ ],
+ "seed": 17335,
+ "steps": 14,
+ "draft": true,
+ "style": "A cinematic live-action winter travel film on the coast of western Japan. Detailed natural textures, cold deep teal shadows, golden light, organic motion blur, realistic scale and continuous motion, one shot.",
+ "setting": "A short silver and red diesel train on a curved concrete railway viaduct, steep forested winter coast of Japan on the right, incoming sea swell on the left.",
+ "first_frame": "f0_first.png",
+ "audio": {
+  "fixed": {
+   "file": "f1_guide.wav"
+  }
+ },
+ "soundscape": "Breaking surf, low rumble turning into a fast rhythmic wheel clatter.",
+ "music": "N/A",
+ "subjects": [],
+ "shots": [
+  {
+   "camera": "A single low drone shot races forward just above the foaming ocean and then cranes gently up and right towards the train.",
+   "action": "Starting from <Picture 1>, the foreground swell curls and crashes into the black rock, throwing a veil of bright white spray upwards. The camera flies through stray droplets and clears the rock. The silver train advances rapidly along the fixed track to screen right, headlights bright. Its leading cab grows larger and sweeps out to the right as the following silver carriages slide past, reflecting streaks of orange sunlight. The white foam continues streaming back between the rocks below.",
+   "dialogue": []
+  }
+ ],
+ "constraints": [
+  "One continuous shot. Stable geometry. No cuts or crossfades. No subtitles and no on-screen text appear.",
+  "No people enter the shot."
+ ]
+}

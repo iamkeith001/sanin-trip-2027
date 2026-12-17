@@ -1,0 +1,22 @@
+subject_definitions:
+<Picture 1> is the first frame of [Shot 1], fixing the camera position, framing, set layout and lighting.
+<Audio 1> is the complete, exactly timed soundtrack of the target video, containing only quiet room tone.
+
+summary:
+[keyframe completion + audio reuse] The target video is one continuous shot set in Downward view of white Japanese storehouses reflected in dark canal water, beginning from <Picture 1>.
+
+retention_analysis:
+<Picture 1> ([Shot 1] first frame): fully_preserved - camera position, framing, set layout, furniture and lighting are retained.
+<Audio 1>: fully_copy - <Audio 1> is reused 1:1 as the target video's complete audio track, and lips follow it exactly.
+
+detailed_description:
+The target video is in the style of A cinematic live-action winter travel film on the coast of western Japan. Detailed natural textures, cold deep teal shadows, golden light, organic motion blur, realistic scale and continuous motion, one shot..
+[Shot 1] The shot begins from <Picture 1>.  A steady, nearly stationary camera looking down at the water surface. Starting from <Picture 1>, the reflected rooftops hang in a delicate still water mirror for a moment. A single droplet strikes near the center. Concentric ripples spread across the luminous reflections, breaking them into shimmering curved bands. The small floating leaf rocks gently as the ripple passes. After the last wave reaches the frame edge, the reflected lights slowly come back into focus.
+One continuous shot. Stable geometry. No cuts or crossfades. No subtitles and no on-screen text appear.
+No people enter the shot.
+
+overall_soundscape:
+One water drop followed by gentle ripples.
+
+non_diegetic_music:
+N/A

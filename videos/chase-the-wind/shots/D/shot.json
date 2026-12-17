@@ -1,0 +1,32 @@
+{
+ "duration": 4,
+ "size": [
+  1344,
+  768
+ ],
+ "seed": 17338,
+ "steps": 14,
+ "draft": true,
+ "style": "A cinematic live-action winter travel film on the coast of western Japan. Detailed natural textures, cold deep teal shadows, golden light, organic motion blur, realistic scale and continuous motion, one shot.",
+ "setting": "A bamboo spout feeding a Japanese hot spring in winter",
+ "first_frame": "f0_first.png",
+ "audio": {
+  "fixed": {
+   "file": "f1_guide.wav"
+  }
+ },
+ "soundscape": "Close, bright trickling water.",
+ "music": "N/A",
+ "subjects": [],
+ "shots": [
+  {
+   "camera": "An intimate macro lens creeps forward toward the stream as focus moves to the surface.",
+   "action": "Starting from <Picture 1>, a continuous stream tumbles from the bamboo mouth and strikes the water. Tiny backlit drops bounce in sharply focused arcs, break into smaller beads and disappear. Several expanding ripples sweep across the pool and distort the golden reflection. A cloud of warm steam curls from right to left until bright golden vapor almost fills the camera view.",
+   "dialogue": []
+  }
+ ],
+ "constraints": [
+  "One continuous shot. Stable geometry. No cuts or crossfades. No subtitles and no on-screen text appear.",
+  "No people enter the shot."
+ ]
+}

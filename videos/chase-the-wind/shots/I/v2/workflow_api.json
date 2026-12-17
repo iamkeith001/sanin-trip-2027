@@ -1,0 +1,305 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "2": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_32b_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+   "type": "minimax",
+   "device": "default"
+  }
+ },
+ "3": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+  }
+ },
+ "4": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+  }
+ },
+ "6": {
+  "class_type": "MiniMaxH3ReferenceToVideo",
+  "inputs": {
+   "clip": [
+    "2",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ],
+   "audio_vae": [
+    "4",
+    0
+   ],
+   "prompt": "subject_definitions:\n<Picture 1> is the first frame of [Shot 1], fixing the camera position, framing, set layout and lighting.\n<Audio 1> is the complete, exactly timed soundtrack of the target video, containing only quiet room tone.\n\nsummary:\n[keyframe completion + audio reuse] The target video is one continuous shot set in An empty long traditional Japanese wooden shrine corridor at Kibitsu in Okayama, beginning from <Picture 1>.\n\nretention_analysis:\n<Picture 1> ([Shot 1] first frame): fully_preserved - camera position, framing, set layout, furniture and lighting are retained.\n<Audio 1>: fully_copy - <Audio 1> is reused 1:1 as the target video's complete audio track, and lips follow it exactly.\n\ndetailed_description:\nThe target video is in the style of A cinematic live-action winter travel film on the coast of western Japan. Detailed natural textures, cold deep teal shadows, golden light, organic motion blur, realistic scale and continuous motion, one shot..\n[Shot 1] The shot begins from <Picture 1>.  A perfectly centered, smooth dolly forward down the middle of the corridor at a constant, moderate walking speed, level horizon, no roll and no turns. Starting from <Picture 1>, the camera glides steadily forward along the center of the corridor at an even pace, passing about four pairs of thick wooden posts in total. Each post is solid and keeps the same shape and position as it slides past the edges of the frame. Warm diagonal shadows and bars of morning sunlight move gently across the stone floor. The roof beams and both rows of pillars stay straight and orderly, and the shrine hall at the far end grows slowly larger in the bright light.\nOne continuous shot. Stable geometry. No cuts or crossfades. No subtitles and no on-screen text appear.\nNo people enter the shot.\nThe camera speed stays constant from start to end.\n\noverall_soundscape:\nShort pulses of air rushing past timber columns.\n\nnon_diegetic_music:\nN/A",
+   "width": 1344,
+   "height": 768,
+   "length": 124,
+   "ref_image_size": "match",
+   "ref_images.ref_image_0": [
+    "5",
+    0
+   ],
+   "ref_audios.ref_audio_0": [
+    "32",
+    0
+   ]
+  }
+ },
+ "7": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 27343
+  }
+ },
+ "8": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "euler"
+  }
+ },
+ "9": {
+  "class_type": "BasicScheduler",
+  "inputs": {
+   "model": [
+    "80",
+    0
+   ],
+   "scheduler": "simple",
+   "steps": 4,
+   "denoise": 1.0
+  }
+ },
+ "12": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "11",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ]
+  }
+ },
+ "15": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "14",
+    0
+   ],
+   "filename_prefix": "h3_shot/out_1797512925_0ba15c31",
+   "format": "mp4",
+   "codec": "h264"
+  }
+ },
+ "16": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "12",
+    0
+   ],
+   "filename_prefix": "h3_shot_png/out_1797512925_0ba15c31/f"
+  }
+ },
+ "82": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "lora_name": "dmad_h3_4step_lora_critic_comfy.safetensors",
+   "strength_model": 1.0
+  }
+ },
+ "83": {
+  "class_type": "MiniMaxH3SigmaShift",
+  "inputs": {
+   "model": [
+    "82",
+    0
+   ],
+   "shift_video": 12,
+   "shift_audio": 2
+  }
+ },
+ "80": {
+  "class_type": "ModelAttentionBackend",
+  "inputs": {
+   "model": [
+    "83",
+    0
+   ],
+   "attention": "comfy kitchen attention"
+  }
+ },
+ "5": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "h3_shot/out_1797512925_0ba15c31_first.png"
+  }
+ },
+ "32": {
+  "class_type": "LoadAudio",
+  "inputs": {
+   "audio": "h3_shot/out_1797512925_0ba15c31_guide.wav"
+  }
+ },
+ "60": {
+  "class_type": "VAEEncodeAudio",
+  "inputs": {
+   "audio": [
+    "32",
+    0
+   ],
+   "vae": [
+    "4",
+    0
+   ]
+  }
+ },
+ "61": {
+  "class_type": "SolidMask",
+  "inputs": {
+   "value": 0.0,
+   "width": 32,
+   "height": 32
+  }
+ },
+ "62": {
+  "class_type": "SetLatentNoiseMask",
+  "inputs": {
+   "samples": [
+    "60",
+    0
+   ],
+   "mask": [
+    "61",
+    0
+   ]
+  }
+ },
+ "63": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "6",
+    1
+   ],
+   "audio_latent": [
+    "62",
+    0
+   ]
+  }
+ },
+ "40": {
+  "class_type": "MiniMaxH3AddGuide",
+  "inputs": {
+   "positive": [
+    "6",
+    0
+   ],
+   "latent": [
+    "63",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ],
+   "image": [
+    "5",
+    0
+   ],
+   "frame_idx": 0
+  }
+ },
+ "41": {
+  "class_type": "MiniMaxH3AddGuide",
+  "inputs": {
+   "positive": [
+    "40",
+    0
+   ],
+   "latent": [
+    "63",
+    0
+   ],
+   "audio_vae": [
+    "4",
+    0
+   ],
+   "audio": [
+    "32",
+    0
+   ],
+   "frame_idx": 0
+  }
+ },
+ "14": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "12",
+    0
+   ],
+   "audio": [
+    "32",
+    0
+   ],
+   "fps": 24
+  }
+ },
+ "10": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "80",
+    0
+   ],
+   "conditioning": [
+    "41",
+    0
+   ]
+  }
+ },
+ "11": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "7",
+    0
+   ],
+   "guider": [
+    "10",
+    0
+   ],
+   "sampler": [
+    "8",
+    0
+   ],
+   "sigmas": [
+    "9",
+    0
+   ],
+   "latent_image": [
+    "63",
+    0
+   ]
+  }
+ }
+}

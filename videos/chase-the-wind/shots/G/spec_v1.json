@@ -1,0 +1,32 @@
+{
+  "duration": 5,
+  "size": [
+    1344,
+    768
+  ],
+  "seed": 17341,
+  "steps": 14,
+  "draft": true,
+  "style": "A cinematic live-action winter travel film on the coast of western Japan. Detailed natural textures, cold deep teal shadows, golden light, organic motion blur, realistic scale and continuous motion, one shot.",
+  "setting": "Tottori dune crest glancing into the wind at sunset",
+  "first_frame": "first.png",
+  "audio": {
+    "fixed": {
+      "file": "guide.wav"
+    }
+  },
+  "soundscape": "Sand hissing in the wind.",
+  "music": "N/A",
+  "subjects": [],
+  "shots": [
+    {
+      "camera": "Ultra-low forward racing FPV shot skimming the sand toward the ridge.",
+      "action": "Starting from <Picture 1>, the nearest parallel ripples stream rapidly underneath the low moving lens. Wind lifts a continuous thin plume of sand from the ridge and blows it across the frame from left to right, sparkling in strong backlight. The camera surges just above the edge of the crest, revealing a steep drop and a broad band of deep blue ocean in the distance.",
+      "dialogue": []
+    }
+  ],
+  "constraints": [
+    "One continuous shot. Stable geometry. No cuts or crossfades. No subtitles and no on-screen text appear.",
+    "No people enter the shot."
+  ]
+}

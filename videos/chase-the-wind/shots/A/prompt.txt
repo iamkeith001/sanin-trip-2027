@@ -1,0 +1,22 @@
+subject_definitions:
+<Picture 1> is the first frame of [Shot 1], fixing the camera position, framing, set layout and lighting.
+<Audio 1> is the complete, exactly timed soundtrack of the target video, containing only quiet room tone.
+
+summary:
+[keyframe completion + audio reuse] The target video is one continuous shot set in A short silver and red diesel train on a curved concrete railway viaduct, steep forested winter coast of Japan on the right, incoming sea swell on the left., beginning from <Picture 1>.
+
+retention_analysis:
+<Picture 1> ([Shot 1] first frame): fully_preserved - camera position, framing, set layout, furniture and lighting are retained.
+<Audio 1>: fully_copy - <Audio 1> is reused 1:1 as the target video's complete audio track, and lips follow it exactly.
+
+detailed_description:
+The target video is in the style of A cinematic live-action winter travel film on the coast of western Japan. Detailed natural textures, cold deep teal shadows, golden light, organic motion blur, realistic scale and continuous motion, one shot..
+[Shot 1] The shot begins from <Picture 1>.  A single low drone shot races forward just above the foaming ocean and then cranes gently up and right towards the train. Starting from <Picture 1>, the foreground swell curls and crashes into the black rock, throwing a veil of bright white spray upwards. The camera flies through stray droplets and clears the rock. The silver train advances rapidly along the fixed track to screen right, headlights bright. Its leading cab grows larger and sweeps out to the right as the following silver carriages slide past, reflecting streaks of orange sunlight. The white foam continues streaming back between the rocks below.
+One continuous shot. Stable geometry. No cuts or crossfades. No subtitles and no on-screen text appear.
+No people enter the shot.
+
+overall_soundscape:
+Breaking surf, low rumble turning into a fast rhythmic wheel clatter.
+
+non_diegetic_music:
+N/A

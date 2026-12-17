@@ -1,0 +1,32 @@
+{
+ "duration": 6,
+ "size": [
+  1344,
+  768
+ ],
+ "seed": 17337,
+ "steps": 14,
+ "draft": true,
+ "style": "A cinematic live-action winter travel film on the coast of western Japan. Detailed natural textures, cold deep teal shadows, golden light, organic motion blur, realistic scale and continuous motion, one shot.",
+ "setting": "The lantern-lit canal at Kinosaki Onsen in Japan during a light snowfall",
+ "first_frame": "f0_first.png",
+ "audio": {
+  "fixed": {
+   "file": "f1_guide.wav"
+  }
+ },
+ "soundscape": "Soft river ripples in a light winter breeze.",
+ "music": "N/A",
+ "subjects": [],
+ "shots": [
+  {
+   "camera": "An agile stabilized forward flight just above the water, rising smoothly above bridge height.",
+   "action": "Starting from <Picture 1>, the camera accelerates along the surface of the narrow canal. Nearest willow branches sweep overhead and leave the frame, revealing warm amber lights trembling on water. The camera rises and clears the low stone bridge, moving above it and continuing straight toward distant ryokan. Each fixed building retains its shape, individual snowflakes moving gently downward against the blue twilight.",
+   "dialogue": []
+  }
+ ],
+ "constraints": [
+  "One continuous shot. Stable geometry. No cuts or crossfades. No subtitles and no on-screen text appear.",
+  "No people enter the shot."
+ ]
+}

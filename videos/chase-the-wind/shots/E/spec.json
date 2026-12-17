@@ -1,0 +1,33 @@
+{
+  "duration": 7,
+  "size": [
+    1344,
+    768
+  ],
+  "seed": 27339,
+  "steps": 14,
+  "draft": true,
+  "style": "A cinematic live-action winter travel film on the coast of western Japan. Detailed natural textures, cold deep teal shadows, golden light, organic motion blur, realistic scale and continuous motion, one shot.",
+  "setting": "The real pine covered Amanohashidate sandbar, two bays in Kyoto Prefecture",
+  "first_frame": "first.png",
+  "audio": {
+    "fixed": {
+      "file": "guide.wav"
+    }
+  },
+  "soundscape": "Broad icy wind and distant waves.",
+  "music": "N/A",
+  "subjects": [],
+  "shots": [
+    {
+      "camera": "A smooth aerial drone shot that rises steadily over the foreground pine crowns and then glides slowly forward, horizon fixed and level.",
+      "action": "Starting from <Picture 1>, the foreground pine crowns slide downward and out of view as the drone rises gently into open air. The long narrow sandbar covered with dark green pines is solid land: it keeps the same shape, the same width and the same position for the whole shot, a fixed green diagonal dividing the two blue bays, with pale sand edges and small waves sparkling along its shores. A moving cloud shadow slides across the water and a shaft of golden light opens over the bay. The shot ends high and calm, looking along the intact sandbar toward the far shore and the snowy mountains.",
+      "dialogue": []
+    }
+  ],
+  "constraints": [
+    "One continuous shot. Stable geometry. No cuts or crossfades. No subtitles and no on-screen text appear.",
+    "No people enter the shot.",
+    "The sandbar and its pine trees never sink, dissolve, flood, break apart or fade into the water."
+  ]
+}

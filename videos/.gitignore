@@ -1,0 +1,24 @@
+# 影片專案：只收腳本、spec、文字稿；渲染成品與大型素材留在 iCloud 本機
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.blend
+*.blend1
+*.npz
+*.npy
+*.pdf
+*.log
+film/
+review/
+lint/
+chase-the-wind/冬日三幕/*.html
+chase-the-wind/京都也有海/Cindy/

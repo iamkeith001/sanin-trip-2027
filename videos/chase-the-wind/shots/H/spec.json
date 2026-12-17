@@ -1,0 +1,37 @@
+{
+  "duration": 6,
+  "size": [
+    1344,
+    768
+  ],
+  "seed": 17342,
+  "steps": 14,
+  "draft": true,
+  "style": "A cinematic live-action winter travel film on the coast of western Japan. Detailed natural textures, cold deep teal shadows, golden light, organic motion blur, realistic scale and continuous motion, one shot.",
+  "setting": "A broad amber dune overlooking the blue Sea of Japan at Tottori",
+  "first_frame": "first.png",
+  "audio": {
+    "fixed": {
+      "file": "guide.wav"
+    }
+  },
+  "soundscape": "Gusts and soft rhythmic footfalls.",
+  "music": "N/A",
+  "subjects": [
+    {
+      "key": "party",
+      "desc": "Exactly six small, clearly separated adult travelers on a ridge, one in red and five in dark winter jackets, seen from far away."
+    }
+  ],
+  "shots": [
+    {
+      "camera": "The camera cranes up and pulls back gracefully to reveal the enormous landscape around the group.",
+      "action": "Starting from <Picture 1>, the same six distant walkers take several determined uphill steps to the right along the crest, feet sinking into sand. The leader slows at the summit and looks toward the ocean. The others continue climbing, keeping their separate positions. Coats flutter in the gust as fine golden sand skims over the ridge and long shadows follow each step. The view widens and the entire line remains clearly silhouetted.",
+      "dialogue": []
+    }
+  ],
+  "constraints": [
+    "One continuous shot. Stable geometry. No cuts or crossfades. No subtitles and no on-screen text appear.",
+    "Exactly six distant adult hikers remain throughout."
+  ]
+}

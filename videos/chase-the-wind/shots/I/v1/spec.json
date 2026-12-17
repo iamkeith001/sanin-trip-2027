@@ -1,0 +1,32 @@
+{
+  "duration": 5,
+  "size": [
+    1344,
+    768
+  ],
+  "seed": 17343,
+  "steps": 14,
+  "draft": true,
+  "style": "A cinematic live-action winter travel film on the coast of western Japan. Detailed natural textures, cold deep teal shadows, golden light, organic motion blur, realistic scale and continuous motion, one shot.",
+  "setting": "An empty long traditional Japanese wooden shrine corridor at Kibitsu in Okayama",
+  "first_frame": "first.png",
+  "audio": {
+    "fixed": {
+      "file": "guide.wav"
+    }
+  },
+  "soundscape": "Short pulses of air rushing past timber columns.",
+  "music": "N/A",
+  "subjects": [],
+  "shots": [
+    {
+      "camera": "A perfectly centered accelerating dolly forward down the middle, no roll and no turns.",
+      "action": "Starting from <Picture 1>, the camera races forward along the corridor, past successive pairs of wooden posts. The closest pillars sweep naturally off both sides with crisp parallax. Diagonal shadows and bars of bright sunlight pass rapidly along the stone path underneath. The roof and lines of pillars remain solid and straight as a distant bright pool of sunlight fills the forward view.",
+      "dialogue": []
+    }
+  ],
+  "constraints": [
+    "One continuous shot. Stable geometry. No cuts or crossfades. No subtitles and no on-screen text appear.",
+    "No people enter the shot."
+  ]
+}

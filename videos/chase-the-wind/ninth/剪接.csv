@@ -1,0 +1,13 @@
+鏡號,開始秒,結束秒,片段,起格
+X01,0,7,intro.mp4,0
+B02,7,10.5,../shots/B/clip_smooth.mp4,37
+A03,10.5,14.5,../shots/A/clip_smooth.mp4,0
+C04,14.5,17.75,../shots/C/clip_smooth.mp4,13
+D05,17.75,20,../shots/D/clip_smooth.mp4,14
+E06,20,24.75,../shots/E/clip.mp4,9
+F07,24.75,27.5,../shots/F/clip.mp4,8
+G08,27.5,30.5,../shots/G/clip_smooth.mp4,14
+H09,30.5,36.5,../shots/H/clip.mp4,4
+J10,36.5,38.5,../shots/J/clip.mp4,11
+K11,38.5,44,../shots/K/clip.mp4,6
+L12,44,50,../shots/L/clip.mp4,4

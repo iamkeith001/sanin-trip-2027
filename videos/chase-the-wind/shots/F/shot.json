@@ -1,0 +1,32 @@
+{
+ "duration": 4,
+ "size": [
+  1344,
+  768
+ ],
+ "seed": 17340,
+ "steps": 14,
+ "draft": true,
+ "style": "A cinematic live-action winter travel film on the coast of western Japan. Detailed natural textures, cold deep teal shadows, golden light, organic motion blur, realistic scale and continuous motion, one shot.",
+ "setting": "A Japanese black pine branch in the coastal wind after fresh snow",
+ "first_frame": "f0_first.png",
+ "audio": {
+  "fixed": {
+   "file": "f1_guide.wav"
+  }
+ },
+ "soundscape": "Whistling wind and powder falling.",
+ "music": "N/A",
+ "subjects": [],
+ "shots": [
+  {
+   "camera": "An extremely close fixed macro camera, thin plane of focus on the pine needles.",
+   "action": "Starting from <Picture 1>, the dark needles initially remain still. A sharp gust pushes their flexible tips to the right, knocking the powder loose. Thousands of individual white snow crystals stream to screen right through a shaft of sunlight and past the lens. The snow-covered branch rebounds once and settles, leaving a lingering plume of airborne powder glittering in the sun.",
+   "dialogue": []
+  }
+ ],
+ "constraints": [
+  "One continuous shot. Stable geometry. No cuts or crossfades. No subtitles and no on-screen text appear.",
+  "No people enter the shot."
+ ]
+}
