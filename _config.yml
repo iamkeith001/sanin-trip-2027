@@ -13,3 +13,4 @@ exclude:
   - firebase.json
   - firestore.rules
   - videos
+  - "*.pdf"
